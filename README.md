@@ -31,7 +31,7 @@ I am a System developer who completed a three-month Work Integrated Learning pla
 | Area | Summary |
 |---|---|
 | Projects | Coxy Wallet, AI Donation Tracker, Zonke, Zonke Revamp, Tobb Technologies Service Catalogue |
-| Days logged | 22 |
+| Days logged | 19 |
 | Technologies and tools | Ubuntu Linux, JavaScript, HTML, CSS, Haskell, Cardano, Laravel, PHP, Blade, MySQL, XAMPP, Figma |
 
 ## Portfolio index
